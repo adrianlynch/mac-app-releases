@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.6</title>
+      <pubDate>Mon, 07 Dec 2026 07:19:40 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.1.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;General settings now show the app icon, name and version together, followed by Updates and Startup.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.6/KeyboardMill-0.1.6.zip" type="application/octet-stream" length="3112642" sparkle:edSignature="FeSERfrmhn2OoelFHAz04GzvIXcVNr94Pv/sDoWpgN8I9LFsi7tkMgdw3FvUMlvnIyjd8pbLRKJCQcMKmzw6Dg=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.5</title>
       <pubDate>Mon, 07 Dec 2026 06:59:39 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
@@ -43,6 +52,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: VadwQw9fyorKi24sg2IGLTx/Uazp3sKSYTT21lglH6qDTX6pWa8F3WAAYMYKgBGJMX0J/+DgwVggdAOiD0faCQ==
-length: 3607
+edSignature: 3BzZtzdo4zQhCmZquwal4V48gIDrsH4RxZ8uRO7hXYNewmjaPEIt4nZJlfwRm4c2XINzORglT/VPxc61HQIuAw==
+length: 4365
 -->

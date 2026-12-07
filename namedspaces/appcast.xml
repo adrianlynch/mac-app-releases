@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.10</title>
+      <pubDate>Mon, 07 Dec 2026 08:09:24 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.2.10</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixed Settings windows growing when the sidebar opens and getting stuck when resized.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.10/NamedSpaces-0.2.10.zip" type="application/octet-stream" length="3466781" sparkle:edSignature="q6WnNRiV3AnYNe5arc/VBLngsIiK1lIuc7kx0S/FlfF20KnrvziPnl+hbousrXly5YqwD16fJzl8HefLe3XGAA=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.9</title>
       <pubDate>Mon, 07 Dec 2026 07:57:35 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -88,6 +97,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: 96rBTiCC+ReauWeD49vXYEPjiHdpFqq2XR7OuwhEnMrPrlDJkoLntrWNX3syEdewEt3wUjq6LSGSIwvGs4orAQ==
-length: 7388
+edSignature: 4SndshOtfjSKc5ZKgjVDb0cTGDM+jIbasGvhPS2J4mMtz5RS/uOynBQwSK4At2GeaOqkUx9KX3w+RKfugBBpAw==
+length: 8134
 -->

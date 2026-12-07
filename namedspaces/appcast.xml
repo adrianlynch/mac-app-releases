@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.4</title>
+      <pubDate>Mon, 07 Dec 2026 06:59:43 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.2.4</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Settings sidebar icons now have more space inside their colored tiles.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.4/NamedSpaces-0.2.4.zip" type="application/octet-stream" length="3442496" sparkle:edSignature="bQBYyH5ClHW50mxcSXK9Azick+aQ94sMFCqrxfKYBWTjMCkQ+wCUCpOj1uYXi0b9VcQVoJlBQlIWxYPY0ovuBQ=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.3</title>
       <pubDate>Mon, 07 Dec 2026 06:53:27 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
@@ -34,6 +43,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Lo3dUumqBvuQtvYvmKGA65vUvnMovd8kWxRkDYoG8ibkth78TERsvJNqacl5cif+2fT4+NFi9qRJ6U4wxq40BQ==
-length: 2867
+edSignature: NU47DbQ2DLlew5NmcS1N1agu4oFjwQyCfd9Cq2WvEHmdwLdU+LQ+0fYhCrdO09v/uvXWRoFBH3ix2RWIYbtXDg==
+length: 3593
 -->

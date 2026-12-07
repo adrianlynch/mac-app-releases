@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.5</title>
+      <pubDate>Mon, 07 Dec 2026 06:59:39 GMT</pubDate>
+      <sparkle:version>6</sparkle:version>
+      <sparkle:shortVersionString>0.1.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Settings sidebar icons now have more space inside their colored tiles.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.5/KeyboardMill-0.1.5.zip" type="application/octet-stream" length="3110024" sparkle:edSignature="u2UmJRzbCc8ZKtPuUhXQGgE6dUiq8Gu/ysABaOoKxlE6uZzxcx8RN34nIawsWMj2DtLw4BKm2qeKW/TgbMgWAQ=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.4</title>
       <pubDate>Mon, 07 Dec 2026 06:53:23 GMT</pubDate>
       <sparkle:version>5</sparkle:version>
@@ -34,6 +43,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: czsnp0DHlj1/2XxvTP23Yo1w4c75IcipAcF5Zw0knj8hFDcPuTdkPd27aUmD8QdebTfii12uMVmVyGUNyG5PAQ==
-length: 2878
+edSignature: VadwQw9fyorKi24sg2IGLTx/Uazp3sKSYTT21lglH6qDTX6pWa8F3WAAYMYKgBGJMX0J/+DgwVggdAOiD0faCQ==
+length: 3607
 -->

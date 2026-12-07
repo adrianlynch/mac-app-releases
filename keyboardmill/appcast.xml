@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.3</title>
+      <pubDate>Mon, 07 Dec 2026 06:39:35 GMT</pubDate>
+      <sparkle:version>4</sparkle:version>
+      <sparkle:shortVersionString>0.1.3</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Edit shortcut descriptions and key mappings in the same window as startup and update preferences.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.3/KeyboardMill-0.1.3.zip" type="application/octet-stream" length="3095017" sparkle:edSignature="EFKH+RgpnMdYP25C3HM2Rn1bdcC39TrWRSXud29FqDtEapD335jt7GWUI0trV3DBgt+UBYjv04YpUeDkZHjeCA=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.2</title>
       <pubDate>Mon, 07 Dec 2026 06:13:06 GMT</pubDate>
       <sparkle:version>3</sparkle:version>
@@ -16,6 +25,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: jUT+enFkh4A7CnaTB2JpkGh6/7rEWPYRVbvc8fJSl4zMKMn6GF/eHqNoMyjSzHIW10Ef7JhFplhv6ujuPuqSCQ==
-length: 1340
+edSignature: dEqvfr0FHqyQa1bBRS3hHr3TMmtzACgW7B2NuhScWSUidmvJxTVBHSXGGG1UJbTNJxS00IjPT98Iv6EFqiioCg==
+length: 2096
 -->

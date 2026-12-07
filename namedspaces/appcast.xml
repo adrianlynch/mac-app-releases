@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.5</title>
+      <pubDate>Mon, 07 Dec 2026 07:19:42 GMT</pubDate>
+      <sparkle:version>7</sparkle:version>
+      <sparkle:shortVersionString>0.2.5</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;General settings now show the app icon, name and version together, followed by Updates and Startup.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.5/NamedSpaces-0.2.5.zip" type="application/octet-stream" length="3447001" sparkle:edSignature="lbyklb2FEIOz5ah2Umb48CirSbvG7SJog2mKEDzxbvpEdeXkT7BMfi4GjgXF2Kp+kOOAL1VFhuqEAY6e5iRXDA=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.4</title>
       <pubDate>Mon, 07 Dec 2026 06:59:43 GMT</pubDate>
       <sparkle:version>6</sparkle:version>
@@ -43,6 +52,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: NU47DbQ2DLlew5NmcS1N1agu4oFjwQyCfd9Cq2WvEHmdwLdU+LQ+0fYhCrdO09v/uvXWRoFBH3ix2RWIYbtXDg==
-length: 3593
+edSignature: mV4Rx4dmsYd02FHzIklmFl9b1n8wmm80wGKmSA7KBSefrQ8xTj48XG8WgIz5sCYaVjHaTSZhyPkUCt8EmEOYDQ==
+length: 4348
 -->

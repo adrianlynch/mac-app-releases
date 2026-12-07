@@ -1,8 +1,21 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>KeyboardMill</title>
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
+    <item>
+      <title>KeyboardMill 0.1.2</title>
+      <pubDate>Mon, 07 Dec 2026 06:13:06 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.1.2</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Add a description beside each shortcut. The shortcut editor and Settings now have matching headers.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.2/KeyboardMill-0.1.2.zip" type="application/octet-stream" length="3057489" sparkle:edSignature="35CXrspRnoqgxFF9yLIA5t3ADBf8MSKMa15JMW11FU8m+6lKX5JZRQl0LOH/UE7+oUZV0lhcmnIJo4SUGCFACw=="></enclosure>
+    </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: jUT+enFkh4A7CnaTB2JpkGh6/7rEWPYRVbvc8fJSl4zMKMn6GF/eHqNoMyjSzHIW10Ef7JhFplhv6ujuPuqSCQ==
+length: 1340
+-->

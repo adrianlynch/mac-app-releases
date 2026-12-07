@@ -1,8 +1,21 @@
-<?xml version='1.0' encoding='utf-8'?>
-<rss version="2.0">
+<?xml version="1.0" encoding="utf-8" standalone="yes"?><!-- sparkle-sign-warning:
+IMPORTANT: This file was signed by Sparkle. Any modifications to this file requires re-signing this file with generate_appcast or sign_update! The signed signature will be embedded at the end of this file.
+--><rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" version="2.0">
   <channel>
     <title>NamedSpaces</title>
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
+    <item>
+      <title>NamedSpaces 0.2.1</title>
+      <pubDate>Mon, 07 Dec 2026 06:13:11 GMT</pubDate>
+      <sparkle:version>3</sparkle:version>
+      <sparkle:shortVersionString>0.2.1</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Space configuration and Settings now use matching flat icons and typography.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.1/NamedSpaces-0.2.1.zip" type="application/octet-stream" length="3464162" sparkle:edSignature="Ri5kwXcXNjskPk14uGkAADSF0JEJP5VidwKieobGDpnUFs1tt4k0PLSApOlSfikllL7Bhf5d1XvVKPIGJY7EDg=="></enclosure>
+    </item>
   </channel>
-</rss>
+</rss><!-- sparkle-signatures:
+edSignature: 9LYLdnOqrp3DuKEjRSc1b5fyGfLJ273AWUsXUM2f8ufUmLkUrfGji1ahPDodYeaNvyxXDxvx6p78B7ko2e5SDA==
+length: 1312
+-->

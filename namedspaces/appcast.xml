@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.6</title>
+      <pubDate>Mon, 07 Dec 2026 07:28:51 GMT</pubDate>
+      <sparkle:version>8</sparkle:version>
+      <sparkle:shortVersionString>0.2.6</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The app icon now shows a white symbol on a solid burnt orange background.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.6/NamedSpaces-0.2.6.zip" type="application/octet-stream" length="3438530" sparkle:edSignature="VclNGzXgbL1cnKQ/+s6YgZrvect6rdFQ1OkCR2Oun1fb86BLlCu5BZ9aArEhP85kMgdUO3SJd1MfaS1ZpLjbAQ=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.5</title>
       <pubDate>Mon, 07 Dec 2026 07:19:42 GMT</pubDate>
       <sparkle:version>7</sparkle:version>
@@ -52,6 +61,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mV4Rx4dmsYd02FHzIklmFl9b1n8wmm80wGKmSA7KBSefrQ8xTj48XG8WgIz5sCYaVjHaTSZhyPkUCt8EmEOYDQ==
-length: 4348
+edSignature: C3dF5fNit35IFgGyoogYjTr1aMFeHPJgmS/GWCy+imqkNJwlPTozdglXZAX6s8lW28JrWIWfR5swHmxcUGI4CA==
+length: 5077
 -->

@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.8</title>
+      <pubDate>Mon, 07 Dec 2026 07:41:14 GMT</pubDate>
+      <sparkle:version>10</sparkle:version>
+      <sparkle:shortVersionString>0.2.8</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The Spaces table now aligns with the page title and the Name column resizes with the window.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.8/NamedSpaces-0.2.8.zip" type="application/octet-stream" length="3439414" sparkle:edSignature="kqwzMxmz/yUcBM0idldDUVTahQhUJYkVcn1qgPHFegkOO/Q4afyZfROVffJIVVf3pc7yZ6ilZzFoet1kBXJuAg=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.7</title>
       <pubDate>Mon, 07 Dec 2026 07:36:44 GMT</pubDate>
       <sparkle:version>9</sparkle:version>
@@ -70,6 +79,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: qFawOtSLeP21dAE0fUfvRR2/ghd36n8pXguBB073C6d2tIko8ls6PDEZUlpzYSpL4eULugQmFbguP2ivHk2vCQ==
-length: 5869
+edSignature: 8SJH2ItFD933W4wKMECpjHlsNwqUCL6tD3Ysw4a34a8APlKfmorrSyaJ4gXcpFY8fpZgdWq5Nr5Dh1d57NwZDQ==
+length: 6618
 -->

@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.11</title>
+      <pubDate>Mon, 07 Dec 2026 08:39:35 GMT</pubDate>
+      <sparkle:version>12</sparkle:version>
+      <sparkle:shortVersionString>0.1.11</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Fixed a flashing double arrow when showing or hiding the sidebar in Settings.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.11/KeyboardMill-0.1.11.zip" type="application/octet-stream" length="3096287" sparkle:edSignature="sv9lVu3vbW7tPrnviG94/L6yV4et3QKQwP9wZOnS7q3b/eh65he3TLfWgyhTr8Z0pEOret4VKd9vkZyh5ho5Aw=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.10</title>
       <pubDate>Mon, 07 Dec 2026 08:16:30 GMT</pubDate>
       <sparkle:version>11</sparkle:version>
@@ -88,6 +97,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: RVFo9RK0zXY3ST46Xd8/sNGWo6jVBS3h3sHhFzBGAEEE1zwL0MVggi2W4NTY630LDbvPXdUVPVVjswfZ+JoECQ==
-length: 7344
+edSignature: z77hwpa39kwYXZNORquSnU8zGU7AKM3MRh3ylz68irLrU/x3dvBnAfkV0WmCAJrP5ZVMnD6wYGcko4JrDvrnCw==
+length: 8085
 -->

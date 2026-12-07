@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.7</title>
+      <pubDate>Mon, 07 Dec 2026 07:36:44 GMT</pubDate>
+      <sparkle:version>9</sparkle:version>
+      <sparkle:shortVersionString>0.2.7</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Find menu bar and Space-switch popup settings together in the new Appearance section. General contains app details, updates and startup.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.7/NamedSpaces-0.2.7.zip" type="application/octet-stream" length="3440046" sparkle:edSignature="XfFZwbFnx8qErYsTWnqwlU/t6u/9su0WM8hCcKD5L8No88KKiuSj2GJmG2FkjSpOce+LG0MtkF5YNVIJ4dqBAw=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.6</title>
       <pubDate>Mon, 07 Dec 2026 07:28:51 GMT</pubDate>
       <sparkle:version>8</sparkle:version>
@@ -61,6 +70,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: C3dF5fNit35IFgGyoogYjTr1aMFeHPJgmS/GWCy+imqkNJwlPTozdglXZAX6s8lW28JrWIWfR5swHmxcUGI4CA==
-length: 5077
+edSignature: qFawOtSLeP21dAE0fUfvRR2/ghd36n8pXguBB073C6d2tIko8ls6PDEZUlpzYSpL4eULugQmFbguP2ivHk2vCQ==
+length: 5869
 -->

@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.13</title>
+      <pubDate>Tue, 08 Dec 2026 03:17:59 GMT</pubDate>
+      <sparkle:version>14</sparkle:version>
+      <sparkle:shortVersionString>0.1.13</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The General pane now uses the shared settings package for updates and Open at login.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.13/KeyboardMill-0.1.13.zip" type="application/octet-stream" length="3132155" sparkle:edSignature="mPSZATNKzT/AHvwim9GlFtXphk/lRHbF/v/lOLkFH+psemLfH0jHQaswwSNFstJ862YxrHUzCY39OpdnvfAaAg=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.12</title>
       <pubDate>Tue, 08 Dec 2026 00:34:23 GMT</pubDate>
       <sparkle:version>13</sparkle:version>
@@ -106,6 +115,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: mczX6iZW9BQbUmD4hFmE+pZJ/cCXyIcy0K8mb863r1bA1mNRH/GgAOsKWevGbY1W8QthpeE6JXKMbxof+B+/Aw==
-length: 8892
+edSignature: VzYz+kUmAyMRXAmtfNDkwkFmUazNv7Q06l3oBjx77o9LWGkGfhY+QjwLdYRY5hDeKi/ASg/ehHGpaZ46+7IhCg==
+length: 9640
 -->

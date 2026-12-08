@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for NamedSpaces on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>NamedSpaces 0.2.14</title>
+      <pubDate>Tue, 08 Dec 2026 03:18:05 GMT</pubDate>
+      <sparkle:version>16</sparkle:version>
+      <sparkle:shortVersionString>0.2.14</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;The General pane now uses the shared settings package for updates and Open at login.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/namedspaces-0.2.14/NamedSpaces-0.2.14.zip" type="application/octet-stream" length="3492431" sparkle:edSignature="59Xb+wNp2+UxaE58YHczQGrpwMbDT29pQ5IIeGlKV1yStr4i39alN2jBilpm5Wk1HhNjlwl9IeqbYlvoMNdVBA=="></enclosure>
+    </item>
+    <item>
       <title>NamedSpaces 0.2.13</title>
       <pubDate>Mon, 07 Dec 2026 08:46:39 GMT</pubDate>
       <sparkle:version>15</sparkle:version>
@@ -124,6 +133,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: Oa+1/sAJghVvYfJNwlTv4RPowoaVfOjx7++2AerLfhzUH2O101htCaVKNekMwU9sMMMcMv93FkjRo5r1rGAWAw==
-length: 10364
+edSignature: djfxBUiWaE1ahLuNACgiD0/Z9+b9whV+IXqA4iMY5yHYOdu7w/XBmDiBLT/qsfJmvy1b8gP8BagCorK0WqyoAQ==
+length: 11109
 -->

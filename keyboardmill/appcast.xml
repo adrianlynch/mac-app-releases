@@ -6,6 +6,15 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     <description>Updates for KeyboardMill on macOS.</description>
     <link>https://github.com/adrianlynch/mac-app-releases/releases</link>
     <item>
+      <title>KeyboardMill 0.1.12</title>
+      <pubDate>Tue, 08 Dec 2026 00:34:23 GMT</pubDate>
+      <sparkle:version>13</sparkle:version>
+      <sparkle:shortVersionString>0.1.12</sparkle:shortVersionString>
+      <sparkle:minimumSystemVersion>26.0</sparkle:minimumSystemVersion>
+      <description>&lt;p&gt;Use Command with the volume keys to adjust Apple Music in Settings → Media Keys. KeyboardMill checks for conflicts with your saved shortcuts.&lt;/p&gt;</description>
+      <enclosure url="https://github.com/adrianlynch/mac-app-releases/releases/download/keyboardmill-0.1.12/KeyboardMill-0.1.12.zip" type="application/octet-stream" length="3129309" sparkle:edSignature="QV37gQI4T9rfQieX8YNEvA406ewthJuSsTnqLJK4p6C4uny8QWWuBQ6L7GHXGWaG7K1NRw7GKAWUl4YXwCTYDQ=="></enclosure>
+    </item>
+    <item>
       <title>KeyboardMill 0.1.11</title>
       <pubDate>Mon, 07 Dec 2026 08:39:35 GMT</pubDate>
       <sparkle:version>12</sparkle:version>
@@ -97,6 +106,6 @@ IMPORTANT: This file was signed by Sparkle. Any modifications to this file requi
     </item>
   </channel>
 </rss><!-- sparkle-signatures:
-edSignature: z77hwpa39kwYXZNORquSnU8zGU7AKM3MRh3ylz68irLrU/x3dvBnAfkV0WmCAJrP5ZVMnD6wYGcko4JrDvrnCw==
-length: 8085
+edSignature: mczX6iZW9BQbUmD4hFmE+pZJ/cCXyIcy0K8mb863r1bA1mNRH/GgAOsKWevGbY1W8QthpeE6JXKMbxof+B+/Aw==
+length: 8892
 -->
